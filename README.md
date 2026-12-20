@@ -100,7 +100,7 @@ Operation Data".
 
 ## Authors
 
-Ege Gökmen, Baran Gayretli, Çağla Cefakar, Tuğçe Serbes
+[Ege Gökmen](https://github.com/egegkmnn-dotcom), [Çağla Cefakar](https://github.com/cefakarcagla), [Baran Gayretli](https://github.com/bgyretli), [Tuğçe Serbes](https://github.com/tugceserbes)
 Department of Chemical Engineering, Yildiz Technical University, Istanbul
 Project for the course "AI in Chemical Engineering", 2026–2027 Fall
 
