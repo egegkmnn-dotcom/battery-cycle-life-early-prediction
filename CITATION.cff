@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the dataset paper below."
+title: "How Many Cycles Are Enough? Explainable Early Prediction of Cycle Life in 124 Fast-Charged LFP/Graphite Batteries"
+type: software
+version: 1.0.0
+license: BSD-3-Clause
+authors:
+  - family-names: "Gökmen"
+    given-names: "Ege"
+  - family-names: "Gayretli"
+    given-names: "Baran"
+  - family-names: "Cefakar"
+    given-names: "Çağla"
+  - family-names: "Serbes"
+    given-names: "Tuğçe"
+references:
+  - type: article
+    title: "Data-driven prediction of battery cycle life before capacity degradation"
+    authors:
+      - family-names: "Severson"
+        given-names: "Kristen A."
+      - name: "et al."
+    journal: "Nature Energy"
+    volume: 4
+    start: 383
+    end: 391
+    year: 2019
+    doi: 10.1038/s41560-019-0356-8
